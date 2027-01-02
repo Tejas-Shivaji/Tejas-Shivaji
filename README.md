@@ -160,6 +160,12 @@ Developing programming fundamentals through coding challenges, debugging, algori
   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
 </p>
 
+**Databases**
+
+<p>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+</p>
+
 ---
 
 ## 04 · GitHub Activity
